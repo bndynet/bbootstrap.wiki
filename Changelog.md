@@ -1,5 +1,3 @@
-## Changelog
-
 ### v1.3.2
 
 - Perfect layout styles
